@@ -343,33 +343,6 @@ class App {
         this._syncPhysicsUi();
       },
     );
-    document.getElementById("physics-collision")?.addEventListener(
-      "input",
-      (e) => {
-        this._scene.setPhysics({ collision: Number(e.target.value) });
-        this._syncPhysicsUi();
-      },
-    );
-    document.getElementById("physics-hair-collision")?.addEventListener(
-      "input",
-      (e) => {
-        this._scene.setPhysics({ hairCollision: Number(e.target.value) });
-        this._syncPhysicsUi();
-      },
-    );
-    for (const part of ["hair", "skirt", "other"]) {
-      document.getElementById(`physics-strict-${part}`)?.addEventListener(
-        "change",
-        (e) => {
-          this._scene.setPhysics({ strict: { [part]: e.target.checked } });
-          this._syncPhysicsUi();
-        },
-      );
-    }
-    document.getElementById("btn-settle-physics")?.addEventListener(
-      "click",
-      () => this._scene.settlePhysics(),
-    );
     // 風: 左右・上下・前後の強さと、強弱の揺らぎ
     for (const axis of ["x", "y", "z"]) {
       document.getElementById(`wind-${axis}`)?.addEventListener(
@@ -932,16 +905,9 @@ class App {
 
   /** 物理の設定(ON/OFF・重力)を画面の入力欄に反映する。 */
   _syncPhysicsUi() {
-    const { enabled, gravity, wind, gust, collision, hairCollision, strict } =
-      this
-        ._scene
-        .getPhysics();
+    const { enabled, gravity, wind, gust } = this._scene.getPhysics();
     const toggle = document.getElementById("toggle-physics");
     if (toggle) toggle.checked = enabled;
-    for (const part of ["hair", "skirt", "other"]) {
-      const check = document.getElementById(`physics-strict-${part}`);
-      if (check) check.checked = strict?.[part] ?? false;
-    }
     const set = (id, value, digits) => {
       const slider = document.getElementById(id);
       const output = document.getElementById(`${id}-value`);
@@ -953,8 +919,6 @@ class App {
     set("wind-y", wind.y, 1);
     set("wind-z", wind.z, 1);
     set("wind-gust", gust, 2);
-    set("physics-collision", collision, 2);
-    set("physics-hair-collision", hairCollision ?? 0, 2);
   }
 
   /** プロジェクトに保存された物理の設定を復元する(古いプロジェクトには無いので、その場合は今の設定のまま)。 */
@@ -965,10 +929,6 @@ class App {
       gravity: physics.gravity,
       wind: physics.wind,
       gust: physics.gust,
-      collision: physics.collision,
-      hairCollision: physics.hairCollision,
-      strict: physics.strict,
-      hairFit: physics.hairFit, // 古いプロジェクトの名前
     });
     this._syncPhysicsUi();
   }
