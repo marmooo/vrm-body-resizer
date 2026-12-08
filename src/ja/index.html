@@ -111,7 +111,7 @@
       </a>
       <div class="d-flex align-items-center gap-2">
         <button id="btn-load-vrm" class="btn btn-outline-body btn-sm">
-          <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#folder2-open"/></svg>VRM 読込
+          <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#folder2-open"/></svg>VRM 読込
         </button>
         <input type="file" id="input-vrm" accept=".vrm" multiple class="d-none" />
         <select id="lang" class="form-select form-select-sm w-auto" title="Language" aria-label="Language" onchange="changeLang()">
@@ -119,7 +119,7 @@
           <option value="en">English</option>
         </select>
         <button id="btn-theme-toggle" type="button" class="btn btn-outline-body btn-sm" onclick="toggleDarkMode()" title="ダークモード / ライトモードを切り替え" aria-label="ダークモード切り替え">
-          <svg class="theme-icon-dark" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#sun-fill"/></svg><svg class="theme-icon-light" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#moon-stars-fill"/></svg>
+          <svg class="theme-icon-dark" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#sun-fill"/></svg><svg class="theme-icon-light" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#moon-stars-fill"/></svg>
         </button>
       </div>
     </nav>
@@ -131,11 +131,11 @@
       <div id="panel-left" class="bg-body border-end border-secondary d-flex flex-column" style="width:240px; min-width:200px;">
         <div class="p-2 border-bottom border-secondary d-flex align-items-center justify-content-between">
           <span class="small fw-bold text-secondary">
-            <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#person-arms-up"/></svg>体型
+            <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#person-arms-up"/></svg>体型
           </span>
           <div class="d-flex gap-1">
             <button type="button" id="btn-body-reset" class="btn btn-sm btn-outline-secondary" title="体型をすべてリセット" aria-label="体型をすべてリセット">
-              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg>
+              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg>
             </button>
           </div>
         </div>
@@ -146,7 +146,7 @@
                 <label for="p_height" class="mb-0 text-truncate" title="身長">身長</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_height">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="height" title="Reset 身長" aria-label="Reset 身長"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="height" title="Reset 身長" aria-label="Reset 身長"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_height" min="50" max="200" value="100">
@@ -156,7 +156,7 @@
                 <label for="p_build" class="mb-0 text-truncate" title="全体の厚み">全体の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_build">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="build" title="Reset 全体の厚み" aria-label="Reset 全体の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="build" title="Reset 全体の厚み" aria-label="Reset 全体の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_build" min="50" max="200" value="100">
@@ -167,7 +167,7 @@
                 <label for="p_bodyType" class="mb-0 text-truncate" title="細身〜ぽっちゃり">細身〜ぽっちゃり</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_bodyType">0</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="bodyType" title="Reset 細身〜ぽっちゃり" aria-label="Reset 細身〜ぽっちゃり"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="bodyType" title="Reset 細身〜ぽっちゃり" aria-label="Reset 細身〜ぽっちゃり"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_bodyType" min="-100" max="100" value="0">
@@ -178,7 +178,7 @@
                 <label for="p_headLength" class="mb-0 text-truncate" title="頭の長さ">頭の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_headLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="headLength" title="Reset 頭の長さ" aria-label="Reset 頭の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="headLength" title="Reset 頭の長さ" aria-label="Reset 頭の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_headLength" min="50" max="200" value="100">
@@ -188,7 +188,7 @@
                 <label for="p_headWidth" class="mb-0 text-truncate" title="頭の横幅">頭の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_headWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="headWidth" title="Reset 頭の横幅" aria-label="Reset 頭の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="headWidth" title="Reset 頭の横幅" aria-label="Reset 頭の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_headWidth" min="50" max="200" value="100">
@@ -198,7 +198,7 @@
                 <label for="p_headThickness" class="mb-0 text-truncate" title="頭の厚み">頭の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_headThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="headThickness" title="Reset 頭の厚み" aria-label="Reset 頭の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="headThickness" title="Reset 頭の厚み" aria-label="Reset 頭の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_headThickness" min="50" max="200" value="100">
@@ -208,7 +208,7 @@
                 <label for="p_neckLength" class="mb-0 text-truncate" title="首の長さ">首の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_neckLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="neckLength" title="Reset 首の長さ" aria-label="Reset 首の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="neckLength" title="Reset 首の長さ" aria-label="Reset 首の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_neckLength" min="50" max="200" value="100">
@@ -218,7 +218,7 @@
                 <label for="p_neckWidth" class="mb-0 text-truncate" title="首の横幅">首の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_neckWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="neckWidth" title="Reset 首の横幅" aria-label="Reset 首の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="neckWidth" title="Reset 首の横幅" aria-label="Reset 首の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_neckWidth" min="50" max="200" value="100">
@@ -228,7 +228,7 @@
                 <label for="p_neckThickness" class="mb-0 text-truncate" title="首の厚み">首の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_neckThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="neckThickness" title="Reset 首の厚み" aria-label="Reset 首の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="neckThickness" title="Reset 首の厚み" aria-label="Reset 首の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_neckThickness" min="50" max="200" value="100">
@@ -239,7 +239,7 @@
                 <label for="p_shoulderLength" class="mb-0 text-truncate" title="肩の長さ">肩の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_shoulderLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="shoulderLength" title="Reset 肩の長さ" aria-label="Reset 肩の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="shoulderLength" title="Reset 肩の長さ" aria-label="Reset 肩の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_shoulderLength" min="50" max="200" value="100">
@@ -249,7 +249,7 @@
                 <label for="p_shoulderWidth" class="mb-0 text-truncate" title="肩の横幅">肩の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_shoulderWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="shoulderWidth" title="Reset 肩の横幅" aria-label="Reset 肩の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="shoulderWidth" title="Reset 肩の横幅" aria-label="Reset 肩の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_shoulderWidth" min="50" max="200" value="100">
@@ -259,7 +259,7 @@
                 <label for="p_shoulderThickness" class="mb-0 text-truncate" title="肩の厚み">肩の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_shoulderThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="shoulderThickness" title="Reset 肩の厚み" aria-label="Reset 肩の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="shoulderThickness" title="Reset 肩の厚み" aria-label="Reset 肩の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_shoulderThickness" min="50" max="200" value="100">
@@ -270,7 +270,7 @@
                 <label for="p_chestLength" class="mb-0 text-truncate" title="胸の長さ">胸の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_chestLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="chestLength" title="Reset 胸の長さ" aria-label="Reset 胸の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="chestLength" title="Reset 胸の長さ" aria-label="Reset 胸の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_chestLength" min="50" max="200" value="100">
@@ -280,7 +280,7 @@
                 <label for="p_chestWidth" class="mb-0 text-truncate" title="胸の横幅">胸の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_chestWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="chestWidth" title="Reset 胸の横幅" aria-label="Reset 胸の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="chestWidth" title="Reset 胸の横幅" aria-label="Reset 胸の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_chestWidth" min="50" max="200" value="100">
@@ -290,7 +290,7 @@
                 <label for="p_chestThickness" class="mb-0 text-truncate" title="胸の厚み">胸の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_chestThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="chestThickness" title="Reset 胸の厚み" aria-label="Reset 胸の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="chestThickness" title="Reset 胸の厚み" aria-label="Reset 胸の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_chestThickness" min="50" max="200" value="100">
@@ -301,7 +301,7 @@
                 <label for="p_upperChestLength" class="mb-0 text-truncate" title="上胸の長さ">上胸の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_upperChestLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperChestLength" title="Reset 上胸の長さ" aria-label="Reset 上胸の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperChestLength" title="Reset 上胸の長さ" aria-label="Reset 上胸の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_upperChestLength" min="50" max="200" value="100">
@@ -311,7 +311,7 @@
                 <label for="p_upperChestWidth" class="mb-0 text-truncate" title="上胸の横幅">上胸の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_upperChestWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperChestWidth" title="Reset 上胸の横幅" aria-label="Reset 上胸の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperChestWidth" title="Reset 上胸の横幅" aria-label="Reset 上胸の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_upperChestWidth" min="50" max="200" value="100">
@@ -321,7 +321,7 @@
                 <label for="p_upperChestThickness" class="mb-0 text-truncate" title="上胸の厚み">上胸の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_upperChestThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperChestThickness" title="Reset 上胸の厚み" aria-label="Reset 上胸の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperChestThickness" title="Reset 上胸の厚み" aria-label="Reset 上胸の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_upperChestThickness" min="50" max="200" value="100">
@@ -332,7 +332,7 @@
                 <label for="p_waistLength" class="mb-0 text-truncate" title="腰の長さ">腰の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_waistLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="waistLength" title="Reset 腰の長さ" aria-label="Reset 腰の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="waistLength" title="Reset 腰の長さ" aria-label="Reset 腰の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_waistLength" min="50" max="200" value="100">
@@ -342,7 +342,7 @@
                 <label for="p_waistWidth" class="mb-0 text-truncate" title="腰の横幅">腰の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_waistWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="waistWidth" title="Reset 腰の横幅" aria-label="Reset 腰の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="waistWidth" title="Reset 腰の横幅" aria-label="Reset 腰の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_waistWidth" min="50" max="200" value="100">
@@ -352,7 +352,7 @@
                 <label for="p_waistThickness" class="mb-0 text-truncate" title="腰の厚み">腰の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_waistThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="waistThickness" title="Reset 腰の厚み" aria-label="Reset 腰の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="waistThickness" title="Reset 腰の厚み" aria-label="Reset 腰の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_waistThickness" min="50" max="200" value="100">
@@ -362,7 +362,7 @@
                 <label for="p_hipLength" class="mb-0 text-truncate" title="骨盤の長さ">骨盤の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_hipLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="hipLength" title="Reset 骨盤の長さ" aria-label="Reset 骨盤の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="hipLength" title="Reset 骨盤の長さ" aria-label="Reset 骨盤の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_hipLength" min="50" max="200" value="100">
@@ -372,7 +372,7 @@
                 <label for="p_hipWidth" class="mb-0 text-truncate" title="骨盤の横幅">骨盤の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_hipWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="hipWidth" title="Reset 骨盤の横幅" aria-label="Reset 骨盤の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="hipWidth" title="Reset 骨盤の横幅" aria-label="Reset 骨盤の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_hipWidth" min="50" max="200" value="100">
@@ -382,7 +382,7 @@
                 <label for="p_hipThickness" class="mb-0 text-truncate" title="骨盤の厚み">骨盤の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_hipThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="hipThickness" title="Reset 骨盤の厚み" aria-label="Reset 骨盤の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="hipThickness" title="Reset 骨盤の厚み" aria-label="Reset 骨盤の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_hipThickness" min="50" max="200" value="100">
@@ -392,7 +392,7 @@
                 <label for="p_spineCurve" class="mb-0 text-truncate" title="背骨のカーブ">背骨のカーブ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_spineCurve">0</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="spineCurve" title="Reset 背骨のカーブ" aria-label="Reset 背骨のカーブ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="spineCurve" title="Reset 背骨のカーブ" aria-label="Reset 背骨のカーブ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_spineCurve" min="-50" max="50" value="0">
@@ -403,7 +403,7 @@
                 <label for="p_upperArmLength" class="mb-0 text-truncate" title="上腕の長さ">上腕の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_upperArmLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperArmLength" title="Reset 上腕の長さ" aria-label="Reset 上腕の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperArmLength" title="Reset 上腕の長さ" aria-label="Reset 上腕の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_upperArmLength" min="50" max="200" value="100">
@@ -413,7 +413,7 @@
                 <label for="p_upperArmWidth" class="mb-0 text-truncate" title="上腕の横幅">上腕の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_upperArmWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperArmWidth" title="Reset 上腕の横幅" aria-label="Reset 上腕の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperArmWidth" title="Reset 上腕の横幅" aria-label="Reset 上腕の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_upperArmWidth" min="50" max="200" value="100">
@@ -423,7 +423,7 @@
                 <label for="p_upperArmThickness" class="mb-0 text-truncate" title="上腕の厚み">上腕の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_upperArmThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperArmThickness" title="Reset 上腕の厚み" aria-label="Reset 上腕の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperArmThickness" title="Reset 上腕の厚み" aria-label="Reset 上腕の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_upperArmThickness" min="50" max="200" value="100">
@@ -433,7 +433,7 @@
                 <label for="p_lowerArmLength" class="mb-0 text-truncate" title="前腕の長さ">前腕の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_lowerArmLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerArmLength" title="Reset 前腕の長さ" aria-label="Reset 前腕の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerArmLength" title="Reset 前腕の長さ" aria-label="Reset 前腕の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_lowerArmLength" min="50" max="200" value="100">
@@ -443,7 +443,7 @@
                 <label for="p_lowerArmWidth" class="mb-0 text-truncate" title="前腕の横幅">前腕の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_lowerArmWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerArmWidth" title="Reset 前腕の横幅" aria-label="Reset 前腕の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerArmWidth" title="Reset 前腕の横幅" aria-label="Reset 前腕の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_lowerArmWidth" min="50" max="200" value="100">
@@ -453,7 +453,7 @@
                 <label for="p_lowerArmThickness" class="mb-0 text-truncate" title="前腕の厚み">前腕の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_lowerArmThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerArmThickness" title="Reset 前腕の厚み" aria-label="Reset 前腕の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerArmThickness" title="Reset 前腕の厚み" aria-label="Reset 前腕の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_lowerArmThickness" min="50" max="200" value="100">
@@ -464,7 +464,7 @@
                 <label for="p_handLength" class="mb-0 text-truncate" title="手の長さ">手の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_handLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="handLength" title="Reset 手の長さ" aria-label="Reset 手の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="handLength" title="Reset 手の長さ" aria-label="Reset 手の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_handLength" min="50" max="200" value="100">
@@ -474,7 +474,7 @@
                 <label for="p_handWidth" class="mb-0 text-truncate" title="手の横幅">手の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_handWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="handWidth" title="Reset 手の横幅" aria-label="Reset 手の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="handWidth" title="Reset 手の横幅" aria-label="Reset 手の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_handWidth" min="50" max="200" value="100">
@@ -484,7 +484,7 @@
                 <label for="p_handThickness" class="mb-0 text-truncate" title="手の厚み">手の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_handThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="handThickness" title="Reset 手の厚み" aria-label="Reset 手の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="handThickness" title="Reset 手の厚み" aria-label="Reset 手の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_handThickness" min="50" max="200" value="100">
@@ -495,7 +495,7 @@
                 <label for="p_thumbLength" class="mb-0 text-truncate" title="親指：長さ">親指：長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_thumbLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="thumbLength" title="Reset 親指：長さ" aria-label="Reset 親指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="thumbLength" title="Reset 親指：長さ" aria-label="Reset 親指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_thumbLength" min="50" max="200" value="100">
@@ -505,7 +505,7 @@
                 <label for="p_thumbWidth" class="mb-0 text-truncate" title="親指：横幅">親指：横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_thumbWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="thumbWidth" title="Reset 親指：横幅" aria-label="Reset 親指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="thumbWidth" title="Reset 親指：横幅" aria-label="Reset 親指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_thumbWidth" min="50" max="200" value="100">
@@ -515,7 +515,7 @@
                 <label for="p_thumbThickness" class="mb-0 text-truncate" title="親指：厚み">親指：厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_thumbThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="thumbThickness" title="Reset 親指：厚み" aria-label="Reset 親指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="thumbThickness" title="Reset 親指：厚み" aria-label="Reset 親指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_thumbThickness" min="50" max="200" value="100">
@@ -525,7 +525,7 @@
                 <label for="p_indexLength" class="mb-0 text-truncate" title="人差し指：長さ">人差し指：長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_indexLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="indexLength" title="Reset 人差し指：長さ" aria-label="Reset 人差し指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="indexLength" title="Reset 人差し指：長さ" aria-label="Reset 人差し指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_indexLength" min="50" max="200" value="100">
@@ -535,7 +535,7 @@
                 <label for="p_indexWidth" class="mb-0 text-truncate" title="人差し指：横幅">人差し指：横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_indexWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="indexWidth" title="Reset 人差し指：横幅" aria-label="Reset 人差し指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="indexWidth" title="Reset 人差し指：横幅" aria-label="Reset 人差し指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_indexWidth" min="50" max="200" value="100">
@@ -545,7 +545,7 @@
                 <label for="p_indexThickness" class="mb-0 text-truncate" title="人差し指：厚み">人差し指：厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_indexThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="indexThickness" title="Reset 人差し指：厚み" aria-label="Reset 人差し指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="indexThickness" title="Reset 人差し指：厚み" aria-label="Reset 人差し指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_indexThickness" min="50" max="200" value="100">
@@ -555,7 +555,7 @@
                 <label for="p_middleLength" class="mb-0 text-truncate" title="中指：長さ">中指：長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_middleLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="middleLength" title="Reset 中指：長さ" aria-label="Reset 中指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="middleLength" title="Reset 中指：長さ" aria-label="Reset 中指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_middleLength" min="50" max="200" value="100">
@@ -565,7 +565,7 @@
                 <label for="p_middleWidth" class="mb-0 text-truncate" title="中指：横幅">中指：横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_middleWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="middleWidth" title="Reset 中指：横幅" aria-label="Reset 中指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="middleWidth" title="Reset 中指：横幅" aria-label="Reset 中指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_middleWidth" min="50" max="200" value="100">
@@ -575,7 +575,7 @@
                 <label for="p_middleThickness" class="mb-0 text-truncate" title="中指：厚み">中指：厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_middleThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="middleThickness" title="Reset 中指：厚み" aria-label="Reset 中指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="middleThickness" title="Reset 中指：厚み" aria-label="Reset 中指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_middleThickness" min="50" max="200" value="100">
@@ -585,7 +585,7 @@
                 <label for="p_ringLength" class="mb-0 text-truncate" title="薬指：長さ">薬指：長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_ringLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="ringLength" title="Reset 薬指：長さ" aria-label="Reset 薬指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="ringLength" title="Reset 薬指：長さ" aria-label="Reset 薬指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_ringLength" min="50" max="200" value="100">
@@ -595,7 +595,7 @@
                 <label for="p_ringWidth" class="mb-0 text-truncate" title="薬指：横幅">薬指：横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_ringWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="ringWidth" title="Reset 薬指：横幅" aria-label="Reset 薬指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="ringWidth" title="Reset 薬指：横幅" aria-label="Reset 薬指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_ringWidth" min="50" max="200" value="100">
@@ -605,7 +605,7 @@
                 <label for="p_ringThickness" class="mb-0 text-truncate" title="薬指：厚み">薬指：厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_ringThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="ringThickness" title="Reset 薬指：厚み" aria-label="Reset 薬指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="ringThickness" title="Reset 薬指：厚み" aria-label="Reset 薬指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_ringThickness" min="50" max="200" value="100">
@@ -615,7 +615,7 @@
                 <label for="p_littleLength" class="mb-0 text-truncate" title="小指：長さ">小指：長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_littleLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="littleLength" title="Reset 小指：長さ" aria-label="Reset 小指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="littleLength" title="Reset 小指：長さ" aria-label="Reset 小指：長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_littleLength" min="50" max="200" value="100">
@@ -625,7 +625,7 @@
                 <label for="p_littleWidth" class="mb-0 text-truncate" title="小指：横幅">小指：横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_littleWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="littleWidth" title="Reset 小指：横幅" aria-label="Reset 小指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="littleWidth" title="Reset 小指：横幅" aria-label="Reset 小指：横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_littleWidth" min="50" max="200" value="100">
@@ -635,7 +635,7 @@
                 <label for="p_littleThickness" class="mb-0 text-truncate" title="小指：厚み">小指：厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_littleThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="littleThickness" title="Reset 小指：厚み" aria-label="Reset 小指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="littleThickness" title="Reset 小指：厚み" aria-label="Reset 小指：厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_littleThickness" min="50" max="200" value="100">
@@ -646,7 +646,7 @@
                 <label for="p_upperLegLength" class="mb-0 text-truncate" title="太ももの長さ">太ももの長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_upperLegLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperLegLength" title="Reset 太ももの長さ" aria-label="Reset 太ももの長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperLegLength" title="Reset 太ももの長さ" aria-label="Reset 太ももの長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_upperLegLength" min="50" max="200" value="100">
@@ -656,7 +656,7 @@
                 <label for="p_upperLegWidth" class="mb-0 text-truncate" title="太ももの横幅">太ももの横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_upperLegWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperLegWidth" title="Reset 太ももの横幅" aria-label="Reset 太ももの横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperLegWidth" title="Reset 太ももの横幅" aria-label="Reset 太ももの横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_upperLegWidth" min="50" max="200" value="100">
@@ -666,7 +666,7 @@
                 <label for="p_upperLegThickness" class="mb-0 text-truncate" title="太ももの厚み">太ももの厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_upperLegThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperLegThickness" title="Reset 太ももの厚み" aria-label="Reset 太ももの厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="upperLegThickness" title="Reset 太ももの厚み" aria-label="Reset 太ももの厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_upperLegThickness" min="50" max="200" value="100">
@@ -676,7 +676,7 @@
                 <label for="p_lowerLegLength" class="mb-0 text-truncate" title="すねの長さ">すねの長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_lowerLegLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerLegLength" title="Reset すねの長さ" aria-label="Reset すねの長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerLegLength" title="Reset すねの長さ" aria-label="Reset すねの長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_lowerLegLength" min="50" max="200" value="100">
@@ -686,7 +686,7 @@
                 <label for="p_lowerLegWidth" class="mb-0 text-truncate" title="すねの横幅">すねの横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_lowerLegWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerLegWidth" title="Reset すねの横幅" aria-label="Reset すねの横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerLegWidth" title="Reset すねの横幅" aria-label="Reset すねの横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_lowerLegWidth" min="50" max="200" value="100">
@@ -696,7 +696,7 @@
                 <label for="p_lowerLegThickness" class="mb-0 text-truncate" title="すねの厚み">すねの厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_lowerLegThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerLegThickness" title="Reset すねの厚み" aria-label="Reset すねの厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="lowerLegThickness" title="Reset すねの厚み" aria-label="Reset すねの厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_lowerLegThickness" min="50" max="200" value="100">
@@ -707,7 +707,7 @@
                 <label for="p_footLength" class="mb-0 text-truncate" title="足の長さ">足の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_footLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="footLength" title="Reset 足の長さ" aria-label="Reset 足の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="footLength" title="Reset 足の長さ" aria-label="Reset 足の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_footLength" min="50" max="200" value="100">
@@ -717,7 +717,7 @@
                 <label for="p_footWidth" class="mb-0 text-truncate" title="足の横幅">足の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_footWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="footWidth" title="Reset 足の横幅" aria-label="Reset 足の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="footWidth" title="Reset 足の横幅" aria-label="Reset 足の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_footWidth" min="50" max="200" value="100">
@@ -727,7 +727,7 @@
                 <label for="p_footThickness" class="mb-0 text-truncate" title="足の厚み">足の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_footThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="footThickness" title="Reset 足の厚み" aria-label="Reset 足の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="footThickness" title="Reset 足の厚み" aria-label="Reset 足の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_footThickness" min="50" max="200" value="100">
@@ -737,7 +737,7 @@
                 <label for="p_toesLength" class="mb-0 text-truncate" title="つま先の長さ">つま先の長さ</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_toesLength">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="toesLength" title="Reset つま先の長さ" aria-label="Reset つま先の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="toesLength" title="Reset つま先の長さ" aria-label="Reset つま先の長さ"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_toesLength" min="50" max="200" value="100">
@@ -747,7 +747,7 @@
                 <label for="p_toesWidth" class="mb-0 text-truncate" title="つま先の横幅">つま先の横幅</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_toesWidth">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="toesWidth" title="Reset つま先の横幅" aria-label="Reset つま先の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="toesWidth" title="Reset つま先の横幅" aria-label="Reset つま先の横幅"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_toesWidth" min="50" max="200" value="100">
@@ -757,7 +757,7 @@
                 <label for="p_toesThickness" class="mb-0 text-truncate" title="つま先の厚み">つま先の厚み</label>
                 <div class="d-flex align-items-center gap-1 flex-shrink-0">
                   <span id="v_toesThickness">1.00×</span>
-                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="toesThickness" title="Reset つま先の厚み" aria-label="Reset つま先の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg></button>
+                  <button type="button" class="btn btn-sm btn-outline-secondary py-0 px-1 body-slider-reset" data-body-key="toesThickness" title="Reset つま先の厚み" aria-label="Reset つま先の厚み"><svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg></button>
                 </div>
               </div>
               <input type="range" class="form-range form-range-sm" id="p_toesThickness" min="50" max="200" value="100">
@@ -769,7 +769,7 @@
       <div id="canvas-wrapper" class="flex-grow-1 d-flex flex-column position-relative">
         <!-- Drag & drop overlay -->
         <div id="drop-overlay" class="d-none" aria-hidden="true">
-          <div class="drop-overlay-box"><svg class="me-2" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#box-arrow-in-down"/></svg>ここにドロップ<div class="small mt-1">.vrm(モデル追加) / 画像・動画(背景)</div></div>
+          <div class="drop-overlay-box"><svg class="me-2" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#box-arrow-in-down"/></svg>ここにドロップ<div class="small mt-1">.vrm(モデル追加) / 画像・動画(背景)</div></div>
         </div>
 
         <!-- Loading overlay -->
@@ -811,23 +811,23 @@
           <div class="btn-group btn-group-sm w-100" role="group" aria-label="右パネル切替">
             <input type="radio" class="btn-check" name="right-panel-tab" id="tab-model" autocomplete="off">
             <label class="btn btn-outline-primary" for="tab-model" title="Export">
-              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#download"/></svg>
+              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#download"/></svg>
             </label>
             <input type="radio" class="btn-check" name="right-panel-tab" id="tab-bone" autocomplete="off" checked>
             <label class="btn btn-outline-primary" for="tab-bone" title="ボーン">
-              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#person-walking"/></svg>
+              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#person-walking"/></svg>
             </label>
             <input type="radio" class="btn-check" name="right-panel-tab" id="tab-expression" autocomplete="off">
             <label class="btn btn-outline-primary" for="tab-expression" title="表情">
-              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#emoji-smile"/></svg>
+              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#emoji-smile"/></svg>
             </label>
             <input type="radio" class="btn-check" name="right-panel-tab" id="tab-material" autocomplete="off">
             <label class="btn btn-outline-primary" for="tab-material" title="マテリアル">
-              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#palette2"/></svg>
+              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#palette2"/></svg>
             </label>
             <input type="radio" class="btn-check" name="right-panel-tab" id="tab-scene" autocomplete="off">
             <label class="btn btn-outline-primary" for="tab-scene" title="環境">
-              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#image"/></svg>
+              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#image"/></svg>
             </label>
           </div>
         </div>
@@ -883,7 +883,7 @@
             </div>
             <div class="d-grid gap-2">
               <button id="btn-export-model" type="button" class="btn btn-sm btn-primary" disabled>
-                <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#download"/></svg>体型を保存
+                <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#download"/></svg>体型を保存
               </button>
             </div>
             <div id="export-status" class="small text-secondary mt-2"></div>
@@ -921,24 +921,24 @@
         <div class="p-2 border-bottom border-secondary">
           <div class="d-flex align-items-center justify-content-between">
             <span class="small fw-bold text-secondary">
-              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#sliders"/></svg>ボーン回転
+              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#sliders"/></svg>ボーン回転
             </span>
             <button type="button" class="btn btn-sm btn-link text-secondary p-0"
                     data-bs-toggle="collapse" data-bs-target="#bone-controls-help"
                     aria-expanded="false" aria-controls="bone-controls-help"
                     title="操作方法を表示">
-              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#question-circle"/></svg>
+              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#question-circle"/></svg>
             </button>
           </div>
 
           <div class="btn-group btn-group-sm w-100 mt-2" role="group" aria-label="操作方式">
             <input type="radio" class="btn-check" name="manip-mode" id="manip-mode-sphere" autocomplete="off" checked>
             <label class="btn btn-outline-primary" for="manip-mode-sphere">
-              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#circle"/></svg>球
+              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#circle"/></svg>球
             </label>
             <input type="radio" class="btn-check" name="manip-mode" id="manip-mode-gizmo" autocomplete="off">
             <label class="btn btn-outline-primary" for="manip-mode-gizmo">
-              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#bounding-box-circles"/></svg>ギズモ
+              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#bounding-box-circles"/></svg>ギズモ
             </label>
           </div>
           <div class="form-check form-switch mt-2 mb-0">
@@ -949,7 +949,7 @@
 
           <div class="collapse mt-2" id="bone-controls-help">
             <div id="bone-controls-help-body" class="small bone-help-scroll">
-              <div class="fw-bold text-body mb-1"><svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#mouse"/></svg>PC（マウス）</div>
+              <div class="fw-bold text-body mb-1"><svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#mouse"/></svg>PC（マウス）</div>
               <ul class="mb-2 ps-3">
                 <li>モデルを左ドラッグ（球外/ギズモ外）：モデルの位置を移動</li>
                 <li>左ドラッグ（モデル・球・ギズモの外）：カメラ回転</li>
@@ -960,7 +960,7 @@
                 <li>左クリック（中心の黄色い点）：操作対象トグル</li>
                 <li>左押しっぱなし（別のアバター上）：そのアバターを選択（押したままドラッグで移動）</li>
               </ul>
-              <div class="fw-bold text-body mb-1"><svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#tablet"/></svg>タブレット（タッチ）</div>
+              <div class="fw-bold text-body mb-1"><svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#tablet"/></svg>タブレット（タッチ）</div>
               <ul class="mb-0 ps-3">
                 <li>1本指ドラッグ（モデル上）：モデルの位置を移動</li>
                 <li>1本指ドラッグ（モデル・球・ギズモの外）：カメラ回転</li>
@@ -983,14 +983,14 @@
         <div id="panel-tab-expression" class="d-none flex-column flex-grow-1 overflow-hidden">
           <div class="p-2 border-bottom border-secondary d-flex align-items-center justify-content-between">
             <span class="small fw-bold text-secondary">
-              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#emoji-smile"/></svg>表情
+              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#emoji-smile"/></svg>表情
             </span>
             <div class="d-flex gap-1">
             <button type="button" id="btn-random-expressions" class="btn btn-sm btn-outline-secondary" title="表情をランダムにする">
-              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#shuffle"/></svg>
+              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#shuffle"/></svg>
             </button>
             <button type="button" id="btn-reset-expressions" class="btn btn-sm btn-outline-secondary" title="すべての表情をリセット">
-              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg>
+              <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg>
             </button>
             </div>
           </div>
@@ -1003,7 +1003,7 @@
         <div id="panel-tab-scene" class="d-none flex-column flex-grow-1 overflow-hidden">
           <div class="p-2 border-bottom border-secondary">
             <span class="small fw-bold text-secondary">
-              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#image"/></svg>環境</span>
+              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#image"/></svg>環境</span>
           </div>
           <div class="flex-grow-1 overflow-auto p-2">
             <div class="mb-3">
@@ -1011,7 +1011,7 @@
               <div class="d-flex gap-2">
                 <input type="color" id="bg-color" class="form-control form-control-color flex-grow-1" value="#1a1a2e" title="背景色">
                 <button type="button" id="btn-reset-bg-color" class="btn btn-outline-secondary" title="背景色を既定の色に戻す" aria-label="背景色を既定の色に戻す">
-                  <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg>
+                  <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg>
                 </button>
               </div>
             </div>
@@ -1019,7 +1019,7 @@
               <label class="form-label small text-secondary mb-1" for="bg-image">背景画像・動画</label>
               <input type="file" id="bg-image" class="form-control form-control-sm" accept="image/*,video/*">
               <button type="button" id="btn-clear-bg-image" class="btn btn-sm btn-outline-secondary w-100 mt-1">
-                <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#x-circle"/></svg>画像・動画を消してカラーに戻す
+                <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#x-circle"/></svg>画像・動画を消してカラーに戻す
               </button>
             </div>
             <div class="form-check form-switch mb-3">
@@ -1027,7 +1027,7 @@
               <label class="form-check-label small" for="toggle-grid">床グリッドを表示</label>
             </div>
             <hr class="border-secondary">
-            <div class="small fw-bold text-secondary mb-2" title="髪・服・アクセサリなど、モデルに設定された揺れ物(SpringBone)を重力や風で動かします。モデルは重力が設定されていないことが多く、体を傾けたり脚を上げたりしても、そのままでは下へたれません"><svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#sliders"/></svg>物理（揺れ物）</div>
+            <div class="small fw-bold text-secondary mb-2" title="髪・服・アクセサリなど、モデルに設定された揺れ物(SpringBone)を重力や風で動かします。モデルは重力が設定されていないことが多く、体を傾けたり脚を上げたりしても、そのままでは下へたれません"><svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#sliders"/></svg>物理（揺れ物）</div>
             <div class="form-check form-switch mb-2">
               <input class="form-check-input" type="checkbox" role="switch" id="toggle-physics" checked>
               <label class="form-check-label small" for="toggle-physics">揺れ物の物理を有効にする</label>
@@ -1037,7 +1037,7 @@
                 <label for="physics-gravity">重力</label>
                 <span id="physics-gravity-value" class="ms-auto me-1">0.50</span>
                 <button type="button" id="btn-reset-gravity" class="btn btn-sm btn-outline-secondary py-0 px-1" title="重力をリセット" aria-label="重力をリセット">
-                  <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg>
+                  <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg>
                 </button>
               </div>
               <input type="range" class="form-range" id="physics-gravity" min="0" max="2" step="0.05" value="0.5">
@@ -1045,7 +1045,7 @@
             <div class="d-flex justify-content-between align-items-center small text-secondary mt-3 mb-1" title="髪や服が風になびきます。向きは正面から見たワールド座標で、右・上・手前(正面側)が + です">
               <span>風(吹いていく向き)</span>
               <button type="button" id="btn-reset-wind" class="btn btn-sm btn-outline-secondary py-0 px-1" title="風をリセット" aria-label="風をリセット">
-                <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg>
+                <svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg>
               </button>
             </div>
             <div class="mb-1">
@@ -1078,7 +1078,7 @@
             </div>
             <div class="mb-2"></div>
             <hr class="border-secondary">
-            <div class="small fw-bold text-secondary mb-2"><svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#lightbulb"/></svg>ライト</div>
+            <div class="small fw-bold text-secondary mb-2"><svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#lightbulb"/></svg>ライト</div>
             <div id="light-controls"></div>
           </div>
         </div>
@@ -1087,7 +1087,7 @@
         <div id="panel-tab-material" class="d-none flex-column flex-grow-1 overflow-hidden">
           <div class="p-2 border-bottom border-secondary">
             <span class="small fw-bold text-secondary">
-              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#palette2"/></svg>マテリアル
+              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#palette2"/></svg>マテリアル
             </span>
             <select id="material-select" class="form-select form-select-sm mt-2" disabled></select>
           </div>
@@ -1102,15 +1102,15 @@
     <!-- Footer: Action Buttons -->
     <div id="footer" class="bg-body-tertiary border-top border-secondary px-3 py-2 flex-shrink-0 d-flex flex-wrap gap-2 align-items-center">
             <button id="bone-all-random" type="button" class="btn btn-outline-primary btn-sm" title="可動域の範囲内でランダムなポーズにする" aria-label="可動域の範囲内でランダムなポーズにする">
-        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#shuffle"/></svg>ランダムポーズ
+        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#shuffle"/></svg>ランダムポーズ
       </button>
       <button id="btn-reset-pose" type="button" class="btn btn-outline-primary btn-sm" disabled title="ポーズをリセット（位置も含む）">
-        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise"/></svg>ポーズリセット
+        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#arrow-counterclockwise"/></svg>ポーズリセット
       </button>
       <div class="vr mx-1"></div>
       
       <button id="btn-screenshot" class="btn btn-outline-body btn-sm" disabled>
-        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#camera"/></svg>スクリーンショット
+        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#camera"/></svg>スクリーンショット
       </button>
       <select id="screenshot-scale" class="form-select form-select-sm w-auto" title="スクリーンショットの倍率(現在の表示サイズに対する倍率。ブラウザ/GPUの上限を超える場合は自動で下げます)" aria-label="スクリーンショットの倍率">
         <option value="1" selected>×1</option>
@@ -1124,10 +1124,10 @@
       </div>
       <div class="vr mx-1"></div>
       <button id="btn-capture-portrait" class="btn btn-outline-body btn-sm" disabled title="編集中のモデルを、現在のポーズと表情のまま、腰から上の構図で撮影し、背景透過の PNG(600×800)で保存します。ファイル名: モデル名_portrait.png">
-        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#person-circle"/></svg>半身撮影
+        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#person-circle"/></svg>半身撮影
       </button>
       <button id="btn-capture-full-body" class="btn btn-outline-body btn-sm" disabled title="編集中のモデルを、現在のポーズと表情のまま、全身が収まる構図で撮影し、背景透過の PNG(600×800)で保存します。ファイル名: モデル名_full_body.png">
-        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#person-arms-up"/></svg>全身撮影
+        <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#person-arms-up"/></svg>全身撮影
       </button>
     </div>
 
@@ -1160,7 +1160,7 @@
           </div>
           <div class="modal-footer">
             <button type="button" id="model-picker-device" class="btn btn-outline-body btn-sm me-auto">
-              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#folder2-open"/></svg>この端末のファイルから選ぶ…
+              <svg class="me-1" width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#folder2-open"/></svg>この端末のファイルから選ぶ…
             </button>
             <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-dismiss="modal">閉じる</button>
             <button type="button" id="model-picker-load" class="btn btn-primary btn-sm" disabled>このモデルを読み込む</button>
@@ -1201,8 +1201,8 @@
   "app.027": "[vrm-pose-app] 対応づけられなかったボーン: {0}",
   "app.028": "{0}: VRMに対応するボーンを十分に見つけられませんでした(未対応のボーン名の例: {1})",
   "app.029": "{0}: VRMに対応するボーンを十分に見つけられませんでした",
-  "app.030": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#pause-fill\"/></svg>アニメーションを一時停止",
-  "app.031": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#play-fill\"/></svg>アニメーションを再生",
+  "app.030": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#pause-fill\"/></svg>アニメーションを一時停止",
+  "app.031": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#play-fill\"/></svg>アニメーションを再生",
   "app.032": "アニメーション一覧の取得に失敗しました",
   "app.033": "ポーズを選択…",
   "app.034": "{0} を取得できませんでした",
@@ -1210,8 +1210,8 @@
   "app.036": "アニメーション一覧が空です。animations フォルダに .fbx / .glb / .vrma を置いて list.txt を作成してください",
   "app.037": "{0} を読み込めませんでした。ランダム再生を続けます",
   "app.038": "ランダムポーズ再生に失敗しました",
-  "app.039": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#stop-fill\"/></svg>ランダムポーズ再生を停止",
-  "app.040": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#shuffle\"/></svg>ランダムポーズ再生",
+  "app.039": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#stop-fill\"/></svg>ランダムポーズ再生を停止",
+  "app.040": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#shuffle\"/></svg>ランダムポーズ再生",
   "app.041": "<div class=\"text-secondary small p-2\">VRM を読み込んでください</div>",
   "app.042": "{0} をシーンから削除しました",
   "app.043": "選択中のボーンを蝶番に固定し、親ボーン「{0}」から上を動かします",
@@ -1316,13 +1316,13 @@
   "ui.078": "視線: 左",
   "ui.079": "視線: 右",
   "ui.080": "<div class=\"text-secondary small p-2\">ボーンを選択してください</div>",
-  "ui.081": "<svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-counterclockwise\"/></svg> リセット",
+  "ui.081": "<svg width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#arrow-counterclockwise\"/></svg> リセット",
   "ui.082": "このボーンの回転・位置をリセット",
-  "ui.083": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#symmetry-vertical\"/></svg>「{0}」側へミラー",
+  "ui.083": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#symmetry-vertical\"/></svg>「{0}」側へミラー",
   "ui.084": "このボーンと、その子孫（腕なら手・指まで）のポーズを反対側へコピーします。",
-  "ui.085": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#arrow-up-circle\"/></svg>親ボーンへ（{0}）",
+  "ui.085": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#arrow-up-circle\"/></svg>親ボーンへ（{0}）",
   "ui.086": "このボーンより根本側（親）に選択そのものを切り替えます（球の位置も移動します）。「操作対象トグル」（球の中心をクリック）とは別の機能です。",
-  "ui.087": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#info-circle\"/></svg>これが一番根本のボーンです",
+  "ui.087": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#info-circle\"/></svg>これが一番根本のボーンです",
   "ui.088": "{0} 軸だけをリセット",
   "ui.089": "<div class=\"text-secondary small p-2\">このVRMには表情（Expression）がありません</div>",
   "ui.090": "この表情を0に戻す",
@@ -1427,9 +1427,9 @@
   "light.004": "ポイントライト (Point)",
   "light.005": "スポットライト (Spot)",
   "light.006": "ライトがありません。上のボタンから追加してください。",
-  "light.007": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#arrows-move\"/></svg>ビューでライト位置を編集",
+  "light.007": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#arrows-move\"/></svg>ビューでライト位置を編集",
   "light.008": "ONにすると3D画面上に各ライトの位置を示す球が表示されます。ドラッグで平行移動、Shift+ドラッグで奥行き方向に移動できます（クリックのみならそのライトを選択します）。平行光源は向いている先まで線で表示されます。",
-  "light.009": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons/bootstrap-icons.svg#plus-lg\"/></svg>追加",
+  "light.009": "<svg class=\"me-1\" width=\"1em\" height=\"1em\" fill=\"currentColor\" aria-hidden=\"true\"><use href=\"/vrm-body-resizer/icons.svg#plus-lg\"/></svg>追加",
   "light.010": "このライトを消灯",
   "light.011": "このライトを点灯",
   "light.012": "このライトの設定をランダム化する",

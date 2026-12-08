@@ -17,7 +17,7 @@ import { tr } from "./i18n.js";
 const MIN_SIZE = 0.05;
 const MAX_SIZE = 10;
 const HIGHLIGHT_COLOR = 0x4dabf7;
-const ICON_SPRITE = "/vrm-pose-maker/icons/bootstrap-icons.svg";
+const ICON_SPRITE = "/vrm-pose-maker/icons.svg";
 
 export class SceneObjects {
   /**

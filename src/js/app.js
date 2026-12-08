@@ -1060,7 +1060,7 @@ class App {
         face.style.backgroundImage = `url(${model.thumbnail})`;
       } else {
         face.innerHTML =
-          '<svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#person-circle"/></svg>';
+          '<svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#person-circle"/></svg>';
       }
       face.addEventListener("click", () => {
         this._activateModel(model.id);
@@ -1076,7 +1076,7 @@ class App {
       remove.className = "model-chip-remove";
       remove.title = tr("app.018", model.name);
       remove.innerHTML =
-        '<svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons/bootstrap-icons.svg#x"/></svg>';
+        '<svg width="1em" height="1em" fill="currentColor" aria-hidden="true"><use href="/vrm-body-resizer/icons.svg#x"/></svg>';
       remove.addEventListener("click", (e) => {
         e.stopPropagation();
         this._removeModel(model.id);
