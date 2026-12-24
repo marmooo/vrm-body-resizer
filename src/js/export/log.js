@@ -15,11 +15,11 @@
 const RANK = { silent: 0, warn: 1, verbose: 2 };
 
 function resolveLevel(stateOrOpts) {
-    if (!stateOrOpts) return "warn";
-    const opts = stateOrOpts.exportOptions || stateOrOpts;
-    const lv = opts && opts.logLevel;
-    if (lv === "silent" || lv === "verbose" || lv === "warn") return lv;
-    return "warn";
+  if (!stateOrOpts) return "warn";
+  const opts = stateOrOpts.exportOptions || stateOrOpts;
+  const lv = opts && opts.logLevel;
+  if (lv === "silent" || lv === "verbose" || lv === "warn") return lv;
+  return "warn";
 }
 
 /**
@@ -28,17 +28,17 @@ function resolveLevel(stateOrOpts) {
  * @param {...any} args  passed to console.warn
  */
 export function exportLog(stateOrOpts, level, ...args) {
-    const current = resolveLevel(stateOrOpts);
-    const need = RANK[level] != null ? RANK[level] : RANK.warn;
-    const have = RANK[current] != null ? RANK[current] : RANK.warn;
-    if (have < need) return;
-    // Always use console.warn so existing DevTools filters keep working
-    try {
-        console.warn(...args);
-    } catch (e) {}
+  const current = resolveLevel(stateOrOpts);
+  const need = RANK[level] != null ? RANK[level] : RANK.warn;
+  const have = RANK[current] != null ? RANK[current] : RANK.warn;
+  if (have < need) return;
+  // Always use console.warn so existing DevTools filters keep working
+  try {
+    console.warn(...args);
+  } catch (_e) { /* ignore */ }
 }
 
 /** True when verbose detail logs are enabled. */
 export function isExportVerbose(stateOrOpts) {
-    return resolveLevel(stateOrOpts) === "verbose";
+  return resolveLevel(stateOrOpts) === "verbose";
 }

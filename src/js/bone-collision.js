@@ -192,7 +192,7 @@ export function createBodyProxy(vrm) {
         `forearm${S}`,
         `upperArm${S}`,
       ];
-      const addFinger = (joints, tipFrom, tipTo) => {
+      const addFinger = (joints, tipFrom, _tipTo) => {
         const pts = joints.map(P);
         if (pts.some((p) => !p)) return;
         pts.push(

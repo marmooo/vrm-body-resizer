@@ -2,14 +2,14 @@
  * Backward-compatible re-exports. Prefer importing from ./glb-patch.js.
  */
 export {
-    parseGlb,
-    packGlb,
-    patchTexturesOntoGlb,
-    patchMaterialColorsOntoGlb,
-    patchLipOntoGlb,
-    lipTextureToPngBytes,
-    textureToPngBytes,
-    stripLipPaintFromGlb,
-    repairEyeImagesFromPristine,
-    normalizeMaterialName
+  lipTextureToPngBytes,
+  normalizeMaterialName,
+  packGlb,
+  parseGlb,
+  patchLipOntoGlb,
+  patchMaterialColorsOntoGlb,
+  patchTexturesOntoGlb,
+  repairEyeImagesFromPristine,
+  stripLipPaintFromGlb,
+  textureToPngBytes,
 } from "./glb-patch.js";

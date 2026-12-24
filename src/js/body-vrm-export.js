@@ -136,11 +136,11 @@ export function exportBodyShapedVrm(originalBuffer, vrm, rootParams = {}) {
         let src = null;
         try {
           src = humanoid.getRawBoneNode?.(boneName);
-        } catch (_) {}
+        } catch (_) { /* ignore */ }
         if (!src) {
           try {
             src = humanoid.humanBones?.[boneName]?.node;
-          } catch (_) {}
+          } catch (_) { /* ignore */ }
         }
         if (src?.scale) {
           sx = src.scale.x;

@@ -402,7 +402,7 @@ export class BodyShapeController {
         // scale=1 のときの胴周長を記録（以降はスライダー倍率で近似）
         this._restGirth = this._measureRestGirth(vrm);
       }
-    } catch (_) {}
+    } catch (_) { /* ignore */ }
     this._groundDirty = true;
     this._springResetNeeded = true;
     // ベース scale を維持したまま params=1 を適用（上書きで消さない）

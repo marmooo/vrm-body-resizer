@@ -1,1 +1,1 @@
-export{parseGlb,packGlb,patchTexturesOntoGlb,patchMaterialColorsOntoGlb,patchLipOntoGlb,lipTextureToPngBytes,textureToPngBytes,stripLipPaintFromGlb,repairEyeImagesFromPristine,normalizeMaterialName}from"./glb-patch.js"
+export{lipTextureToPngBytes,normalizeMaterialName,packGlb,parseGlb,patchLipOntoGlb,patchMaterialColorsOntoGlb,patchTexturesOntoGlb,repairEyeImagesFromPristine,stripLipPaintFromGlb,textureToPngBytes,}from"./glb-patch.js"

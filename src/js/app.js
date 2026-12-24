@@ -151,7 +151,7 @@ class App {
       // アクティブモデルだけ体型スケールを維持（揺れ物 update より前）
       try {
         if (vrm && this._vrm === vrm) this._bodyShape?.reapplyIfNeeded();
-      } catch (_) {}
+      } catch (_) { /* ignore */ }
     };
 
     this._boneCtrl = new BoneController(this._canvas, this._scene, {
@@ -625,7 +625,7 @@ class App {
     );
 
     // キーボードショートカット
-    window.addEventListener("keydown", (e) => this._onKeyDown(e));
+    globalThis.addEventListener("keydown", (e) => this._onKeyDown(e));
   }
 
   /** プロジェクトファイル(.vrmposer.json)を読み込む。 */
@@ -744,7 +744,7 @@ class App {
       this._scene.setVrms([vrm]);
       try {
         model.thumbnail = this._scene.captureFaceThumbnail(vrm);
-      } catch (_) {}
+      } catch (_) { /* ignore */ }
       this._activateModel(model.id);
       this._showToast(tr("app.011", file.name), "success");
     } catch (err) {
@@ -760,7 +760,7 @@ class App {
     for (const m of [...this._models]) {
       try {
         this._scene.scene?.remove(m.vrm?.scene);
-      } catch (_) {}
+      } catch (_) { /* ignore */ }
       try {
         m.vrm?.scene?.traverse((o) => {
           if (o.geometry) o.geometry.dispose?.();
@@ -776,7 +776,7 @@ class App {
             mat.dispose?.();
           });
         });
-      } catch (_) {}
+      } catch (_) { /* ignore */ }
     }
     this._models = [];
     this._activeModelId = null;
@@ -785,10 +785,10 @@ class App {
     this._vrmFilename = "";
     try {
       this._scene.setVrms([]);
-    } catch (_) {}
+    } catch (_) { /* ignore */ }
     try {
       this._bodyShape?.unbindModel();
-    } catch (_) {}
+    } catch (_) { /* ignore */ }
   }
 
   // =========================================================
@@ -815,22 +815,22 @@ class App {
       depth = 0;
       overlay?.classList.add("d-none");
     };
-    window.addEventListener("dragenter", (e) => {
+    globalThis.addEventListener("dragenter", (e) => {
       if (!hasFiles(e)) return;
       e.preventDefault();
       depth++;
       overlay?.classList.remove("d-none");
     });
-    window.addEventListener("dragover", (e) => {
+    globalThis.addEventListener("dragover", (e) => {
       if (!hasFiles(e)) return;
       e.preventDefault();
       e.dataTransfer.dropEffect = "copy";
     });
-    window.addEventListener("dragleave", (e) => {
+    globalThis.addEventListener("dragleave", (e) => {
       if (!hasFiles(e)) return;
       if (--depth <= 0) hide();
     });
-    window.addEventListener("drop", (e) => {
+    globalThis.addEventListener("drop", (e) => {
       if (!hasFiles(e)) return;
       e.preventDefault();
       hide();
@@ -957,7 +957,7 @@ class App {
       }
       const input = document.getElementById("bg-image");
       if (input) input.value = "";
-    } catch (err) {
+    } catch (_err) {
       this._showToast(tr("app.bgFailed"), "danger");
     }
   }
@@ -2082,7 +2082,10 @@ class App {
     const encoded = relativePath.split("/").map((seg) =>
       encodeURIComponent(seg)
     ).join("/");
-    return new URL(encoded, new URL(ANIMATION_LIST_URL, window.location.href))
+    return new URL(
+      encoded,
+      new URL(ANIMATION_LIST_URL, globalThis.location.href),
+    )
       .href;
   }
 
@@ -2767,7 +2770,7 @@ class App {
     this._modelButtonsEnabled = enabled;
     try {
       this._updateAnimationSelectState();
-    } catch (_) {}
+    } catch (_) { /* ignore */ }
   }
 
   _showToast(message, type = "secondary") {
@@ -2916,7 +2919,7 @@ class App {
     };
   }
 
-  async _exportLightweight(kind = "vrm") {
+  async _exportLightweight(_kind = "vrm") {
     const model = this._models.find((item) => item.id === this._activeModelId);
     const status = document.getElementById("export-status");
     const setStatus = (msg) => {
@@ -2986,7 +2989,7 @@ class App {
                 s: raw.scale.clone(),
               });
             }
-          } catch (_) {}
+          } catch (_) { /* ignore */ }
           try {
             const norm = humanoid.getNormalizedBoneNode?.(name);
             if (norm) {
@@ -2996,12 +2999,12 @@ class App {
                 p: norm.position.clone(),
               });
             }
-          } catch (_) {}
+          } catch (_) { /* ignore */ }
         }
         try {
           humanoid.resetNormalizedPose?.();
           humanoid.update?.();
-        } catch (_) {}
+        } catch (_) { /* ignore */ }
         // Restore initial rest from model capture if available (more reliable)
         if (model.initialQuaternions?.size) {
           for (const [boneName, q] of model.initialQuaternions) {
@@ -3012,11 +3015,11 @@ class App {
                 const p = model.initialPositions?.get(boneName);
                 if (p) node.position.copy(p);
               }
-            } catch (_) {}
+            } catch (_) { /* ignore */ }
           }
           try {
             humanoid.update?.();
-          } catch (_) {}
+          } catch (_) { /* ignore */ }
         }
       }
 
@@ -3027,11 +3030,11 @@ class App {
           let src = null;
           try {
             src = humanoid.getRawBoneNode?.(name);
-          } catch (_) {}
+          } catch (_) { /* ignore */ }
           if (!src) {
             try {
               src = humanoid.humanBones?.[name]?.node;
-            } catch (_) {}
+            } catch (_) { /* ignore */ }
           }
           if (!src) continue;
           if (src.scale) {
@@ -3061,7 +3064,7 @@ class App {
       }
       try {
         humanoid?.update?.();
-      } catch (_) {}
+      } catch (_) { /* ignore */ }
       // Re-apply body shape on the restored pose (scales + curve)
       this._bodyShape?.apply();
 
@@ -3183,7 +3186,7 @@ class App {
               ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
               tex.image = canvas;
               tex.needsUpdate = true;
-            } catch (_) {}
+            } catch (_) { /* ignore */ }
           }
         }
       });
@@ -3266,6 +3269,6 @@ class App {
 }
 
 // アプリ起動
-window.addEventListener("DOMContentLoaded", () => {
+globalThis.addEventListener("DOMContentLoaded", () => {
   new App();
 });

@@ -400,8 +400,8 @@ export class LightGizmo {
   _bindEvents() {
     const c = this._canvas;
     c.addEventListener("mousedown", (e) => this._onDown(e));
-    window.addEventListener("mousemove", (e) => this._onMove(e));
-    window.addEventListener("mouseup", (e) => this._onUp(e));
+    globalThis.addEventListener("mousemove", (e) => this._onMove(e));
+    globalThis.addEventListener("mouseup", (e) => this._onUp(e));
 
     c.addEventListener("touchstart", (e) => this._onTouchStart(e), {
       passive: false,
@@ -563,7 +563,7 @@ export class LightGizmo {
     this._lastY = t.clientY;
   }
 
-  _onTouchEnd(e) {
+  _onTouchEnd(_e) {
     if (!this._dragMode) return;
     if (this._dragMode === "pending") {
       this._setSelected(this._dragLight?.id ?? null);

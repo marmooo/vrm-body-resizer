@@ -171,7 +171,7 @@ export async function compressGlbTextures(buffer, opts = {}) {
     ctx.drawImage(bitmap, 0, 0, w, h);
     try {
       bitmap.close();
-    } catch (_) {}
+    } catch (_) { /* ignore */ }
 
     let hasAlpha = false;
     try {
@@ -204,7 +204,7 @@ export async function compressGlbTextures(buffer, opts = {}) {
           console.warn("[tex] webp unsupported, got", result.mime, "image", i);
         }
       }
-    } catch (e) {
+    } catch (_e) {
       // webp 失敗時は png/jpeg へ
       try {
         outMime = hasAlpha ? "image/png" : "image/jpeg";

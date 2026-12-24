@@ -69,7 +69,7 @@ export class SceneManager {
     });
     // 高DPIの画面(タブレット等は2〜3倍)で描画ピクセル数が跳ね上がらないよう上限を設ける
     this.renderer.setPixelRatio(
-      Math.min(window.devicePixelRatio || 1, MAX_PIXEL_RATIO),
+      Math.min(globalThis.devicePixelRatio || 1, MAX_PIXEL_RATIO),
     );
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
     this.renderer.shadowMap.enabled = true;
@@ -130,7 +130,7 @@ export class SceneManager {
 
     // Resize
     this._onResize();
-    window.addEventListener("resize", () => this._onResize());
+    globalThis.addEventListener("resize", () => this._onResize());
 
     // Animation loop
     this._animate();

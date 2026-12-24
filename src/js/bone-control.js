@@ -177,8 +177,8 @@ export class BoneController {
   _bindEvents() {
     const c = this._canvas;
     c.addEventListener("mousedown", (e) => this._onMouseDown(e));
-    window.addEventListener("mousemove", (e) => this._onMouseMove(e));
-    window.addEventListener("mouseup", (e) => this._onMouseUp(e));
+    globalThis.addEventListener("mousemove", (e) => this._onMouseMove(e));
+    globalThis.addEventListener("mouseup", (e) => this._onMouseUp(e));
     c.addEventListener("contextmenu", (e) => e.preventDefault());
 
     // タッチ
